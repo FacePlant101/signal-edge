@@ -68,7 +68,7 @@
 		"prepublishOnly": "npm run typecheck && npm test"
 	},
 	"dependencies": {
-		"@getmaapp/signal-wasm": "0.6.6"
+		"@getmaapp/signal-wasm": "0.109.1"
 	},
 	"devDependencies": {
 		"@cloudflare/workers-types": "^5.20261103.1",
